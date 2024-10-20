@@ -1,0 +1,6 @@
+
+1. Step one of the lab was to import the case data. To do so, open a new case, and then within the case navigate to "Add Evidence" where you will be met with a screen listing sources of data from your PC. Click on the Paraben Tools category in the list on the left hand side, then select the E3 data case/DS case file source type (see AddNewEvidenceParabenTools.png for reference). Then navigate your files for the case file and select it.
+2. Once the case file has been loaded, expand the trees as much as necessary to confirm that all the data was imported (see ImportOfData.png for reference). You may choose to open every tree but this would be rather time consuming. 
+3. Select the device node in the tree, in the case of the Samsung device I used the icon is a smartphone (named LGLS740). Right click on the device and select content analysis and then choose your desired type. For the purpose of the lab I continued with Content Analysis -> Content Analysis.
+4. The Content Analysis Wizard will pop up, I used the default settings for all 3 screens (see ContentAnalysisWizardSettings1.png, 2, and 3).
+5. Once the analysis is complete you will receive another popup indicating its completion (see ContentAnalysisCompleted.png) and you will be free to look through the Sorted Files in the tab next to your case content (see SortedContentAnalysis.png)

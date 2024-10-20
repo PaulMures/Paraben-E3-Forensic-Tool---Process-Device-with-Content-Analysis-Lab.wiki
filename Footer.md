@@ -1,1 +1,0 @@
-Please see the Step by Step page to follow the images of the lab
